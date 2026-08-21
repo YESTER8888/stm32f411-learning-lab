@@ -1,0 +1,50 @@
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vs/
+.vscode/
+*.code-workspace
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# STM32CubeMX backups
+*.ioc.bak
+Backup/
+
+# Keil MDK user state and build products
+*.uvguix.*
+*.uvgui.*
+Objects/
+Listings/
+*.axf
+*.bin
+*.elf
+*.hex
+*.htm
+*.lnp
+*.map
+*.o
+*.d
+*.crf
+*.dep
+*.iex
+
+# Generic build and temporary files
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+Debug/
+Release/
+*.tmp
+*.log
+*~
+
+# Local secrets
+.env
+.env.*
+!.env.example

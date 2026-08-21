@@ -1,0 +1,46 @@
+name: 学习记录
+description: 为一节课程或一个实验建立可验收任务
+title: "lesson x-x："
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: 课程章节
+      placeholder: 例如 1-0 FryPi 上机测试
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: 实验目标
+      description: 请描述可以观察或测量的结果。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 硬件与软件环境
+      placeholder: 板卡、调试器、CubeMX、Keil 和编译器版本
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 结果与证据
+      description: 完成后添加日志、截图或视频链接。
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 完成检查
+      options:
+        - label: 工程能够重新编译
+        - label: 已完成硬件或仿真验证
+        - label: 已记录问题与解决方法
+        - label: 已更新 PROGRESS.md
+
